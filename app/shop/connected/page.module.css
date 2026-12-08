@@ -1,0 +1,741 @@
+.page {
+  --ink: #14121a;
+  --coral: #ff2d55;
+  --blue: #2d5bff;
+  --yellow: #ffd23f;
+  --green: #00d9a3;
+  --cream: #fff3e2;
+  min-height: 100vh;
+  color: var(--ink);
+  background: #fff;
+  overflow: hidden;
+}
+
+.page * { box-sizing: border-box; }
+
+.nav {
+  height: 76px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--ink);
+}
+
+.logo {
+  color: var(--ink);
+  font-weight: 950;
+  font-size: 15px;
+  letter-spacing: -.7px;
+  text-decoration: none;
+}
+
+.logo span { color: var(--coral); }
+
+.navLink {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 2px solid var(--coral);
+  padding-bottom: 5px;
+}
+
+.checkout {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 55px 30px 35px;
+}
+
+.checkoutTop {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.eyebrow, .sectionTag {
+  display: inline-block;
+  color: var(--coral);
+  font-size: 10px;
+  font-weight: 950;
+  letter-spacing: 1.5px;
+}
+
+.checkoutTop h1 {
+  margin: 10px 0 0;
+  font-size: clamp(38px, 6vw, 62px);
+  line-height: 1;
+  letter-spacing: -3px;
+  font-weight: 950;
+}
+
+.checkoutTop h1 span,
+.productInfo h2 span,
+.stageHeading h2 span {
+  color: var(--coral);
+}
+
+.stepCount {
+  font-size: 11px;
+  font-weight: 950;
+  letter-spacing: 1px;
+  padding-bottom: 7px;
+  white-space: nowrap;
+}
+
+.progress {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 35px 0 0;
+}
+
+.progressItem { min-width: 0; }
+
+.progressBar {
+  height: 6px;
+  border-radius: 10px;
+  background: #e9e6e9;
+  margin-bottom: 9px;
+}
+
+.progressActive { background: var(--coral); }
+
+.progressItem span {
+  color: #8b858d;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.progressItem .currentStep { color: var(--ink); }
+
+.stage {
+  min-height: 470px;
+  padding: 55px 0 35px;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.productVisual {
+  min-height: 390px;
+  background: var(--cream);
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.sticker {
+  position: absolute;
+  right: 22px;
+  top: 22px;
+  z-index: 2;
+  background: var(--green);
+  border: 2px solid var(--ink);
+  padding: 12px;
+  font-size: 9px;
+  font-weight: 950;
+  line-height: 1.4;
+  transform: rotate(5deg);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.cardStack {
+  width: 245px;
+  height: 320px;
+  position: relative;
+}
+
+.deckCard {
+  position: absolute;
+  width: 220px;
+  height: 295px;
+  border: 3px solid var(--ink);
+  border-radius: 17px;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.deckBack {
+  background: var(--blue);
+  transform: rotate(12deg) translate(20px, 3px);
+}
+
+.deckMiddle {
+  background: var(--yellow);
+  transform: rotate(-9deg) translate(-12px, 4px);
+}
+
+.deckFront {
+  background: var(--coral);
+  color: white;
+  padding: 20px;
+  transform: rotate(2deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.deckFront span,
+.deckFront small {
+  font-size: 10px;
+  font-weight: 950;
+  letter-spacing: 1px;
+}
+
+.deckFront b {
+  font-size: 65px;
+  text-align: right;
+  line-height: .8;
+}
+
+.deckFront strong {
+  font-size: 26px;
+  line-height: .95;
+  letter-spacing: -1px;
+}
+
+.productInfo h2 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 18px 0;
+}
+
+.lead {
+  color: #625b64;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.price {
+  font-size: 42px;
+  font-weight: 950;
+  margin: 24px 0 15px;
+  letter-spacing: -2px;
+}
+
+.price small,
+.sidePrice small,
+.reviewTotal small {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.tickList {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.tickList li {
+  padding: 9px 0 9px 27px;
+  position: relative;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.tickList li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #00a77e;
+  font-weight: 950;
+}
+
+.finePrint {
+  color: #827b85;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.stageHeading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 42px;
+}
+
+.stageHeading h2 {
+  font-size: clamp(37px, 5vw, 56px);
+  line-height: 1.02;
+  letter-spacing: -3px;
+  margin: 15px 0;
+  font-weight: 950;
+}
+
+.stageHeading p {
+  color: #6b646e;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.sampleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.sampleCard {
+  min-height: 320px;
+  padding: 24px;
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform .2s;
+  font-family: inherit;
+}
+
+.sampleCard:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.coral {
+  background: var(--coral);
+  color: white;
+}
+
+.blue {
+  background: var(--blue);
+  color: white;
+}
+
+.yellow { background: var(--yellow); }
+
+.sampleTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 9px;
+  font-weight: 950;
+  letter-spacing: .7px;
+}
+
+.sampleSymbol {
+  font-size: 70px;
+  font-weight: 950;
+  margin: 30px 0 12px;
+  line-height: 1;
+}
+
+.sampleCard h3 {
+  font-size: 25px;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  margin: 0 0 18px;
+}
+
+.tapHint {
+  margin-top: auto;
+  padding-top: 20px;
+  font-size: 9px;
+  font-weight: 950;
+  letter-spacing: 1px;
+}
+
+.sampleFlipped { justify-content: center; }
+
+.sampleFlipped h3 {
+  font-size: 21px;
+  margin: 18px 0 10px;
+}
+
+.sampleFlipped p {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.revealedLabel {
+  font-size: 9px;
+  font-weight: 950;
+  letter-spacing: 1px;
+}
+
+.sampleNote,
+.infoNote {
+  text-align: center;
+  color: #77707a;
+  font-size: 12px;
+  margin-top: 28px;
+  line-height: 1.6;
+}
+
+.experienceGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.experienceCard {
+  min-height: 300px;
+  padding: 32px;
+  text-align: left;
+  border: 2px solid var(--ink);
+  background: #f7f5f2;
+  box-shadow: 5px 5px 0 var(--ink);
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform .2s, outline .2s;
+}
+
+.experienceCard:hover:not(:disabled) {
+  transform: translateY(-5px);
+}
+
+.experienceCard.workshop { background: #e9edff; }
+
+.experienceCard.selected {
+  outline: 4px solid var(--green);
+  outline-offset: 4px;
+}
+
+.experienceCard:disabled {
+  opacity: .48;
+  cursor: not-allowed;
+}
+
+.experienceIcon {
+  display: block;
+  font-size: 38px;
+  margin-bottom: 22px;
+}
+
+.optionLabel {
+  color: var(--coral);
+  font-size: 10px;
+  font-weight: 950;
+  letter-spacing: 1px;
+}
+
+.experienceCard h3 {
+  font-size: 29px;
+  margin: 10px 0;
+  letter-spacing: -1px;
+}
+
+.experienceCard p {
+  color: #625b64;
+  line-height: 1.6;
+  max-width: 340px;
+  min-height: 50px;
+}
+
+.experienceCard strong {
+  display: block;
+  margin-top: 25px;
+  font-size: 10px;
+  letter-spacing: .5px;
+}
+
+.experienceCard small {
+  display: block;
+  margin-top: 9px;
+  color: #6b646e;
+  font-size: 10px;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 35px;
+  align-items: start;
+  max-width: 950px;
+  margin: auto;
+}
+
+.detailsForm {
+  background: #fff;
+  border: 2px solid var(--ink);
+  padding: 30px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.detailsForm label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.detailsForm label:first-child { margin-top: 0; }
+
+.detailsForm label span {
+  color: #817985;
+  font-weight: 500;
+}
+
+.detailsForm input,
+.detailsForm textarea {
+  display: block;
+  width: 100%;
+  min-height: 47px;
+  padding: 11px 13px;
+  border: 2px solid #d6d1d8;
+  border-radius: 6px;
+  color: var(--ink);
+  background: white;
+  font: inherit;
+  font-size: 14px;
+}
+
+.detailsForm textarea { resize: vertical; }
+
+.detailsForm input:focus,
+.detailsForm textarea:focus {
+  outline: 3px solid rgba(45,91,255,.18);
+  border-color: var(--blue);
+}
+
+.fieldHint {
+  color: #77707a;
+  font-size: 11px;
+  margin: 7px 0 0;
+}
+
+.sideSummary {
+  background: var(--ink);
+  color: white;
+  padding: 28px;
+  box-shadow: 6px 6px 0 var(--coral);
+}
+
+.sideSummary h3 {
+  font-size: 30px;
+  margin: 15px 0 22px;
+}
+
+.sideSummary h3 span,
+.reviewCard h3 span {
+  color: var(--coral);
+}
+
+.sideSummary > p:not(.finePrint) {
+  border-bottom: 1px solid #49444e;
+  padding: 12px 0;
+  color: #ded9e1;
+  font-size: 13px;
+}
+
+.sidePrice {
+  border-top: 2px solid white;
+  padding-top: 20px;
+  margin-top: 20px;
+  font-size: 31px;
+  font-weight: 950;
+}
+
+.reviewLayout {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 28px;
+  max-width: 950px;
+  margin: auto;
+  align-items: start;
+}
+
+.reviewCard {
+  border: 2px solid var(--ink);
+  padding: 30px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 9px;
+  font-weight: 950;
+  letter-spacing: .8px;
+}
+
+.reviewHeader span { color: #77707a; }
+
+.reviewCard h3 {
+  font-size: 34px;
+  margin: 22px 0;
+  letter-spacing: -1px;
+}
+
+.reviewLine {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e5e1e7;
+  font-size: 12px;
+}
+
+.reviewLine span { color: #77707a; }
+
+.reviewLine strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.reviewTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 22px;
+  margin-top: 18px;
+  border-top: 2px solid var(--ink);
+  font-size: 11px;
+  font-weight: 950;
+}
+
+.reviewTotal strong { font-size: 30px; }
+
+.confirmBox {
+  background: var(--cream);
+  padding: 28px;
+}
+
+.confirmIcon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--green);
+  font-weight: 950;
+  font-size: 20px;
+}
+
+.confirmBox h3 {
+  font-size: 25px;
+  margin: 18px 0 10px;
+}
+
+.confirmBox p {
+  color: #625b64;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.editButton {
+  border: 0;
+  border-bottom: 2px solid var(--coral);
+  padding: 8px 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 950;
+  cursor: pointer;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid #e7e3e8;
+  padding-top: 25px;
+}
+
+.backButton,
+.nextButton {
+  min-height: 50px;
+  padding: 0 22px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 950;
+  letter-spacing: .6px;
+  cursor: pointer;
+}
+
+.backButton {
+  background: white;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+}
+
+.backButton:disabled {
+  opacity: .35;
+  cursor: not-allowed;
+}
+
+.nextButton {
+  background: var(--coral);
+  border: 2px solid var(--ink);
+  color: white;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.nextButton span { margin-left: 15px; }
+
+.checkoutFooter {
+  text-align: center;
+  color: #89828d;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  margin-top: 45px;
+}
+
+@media (max-width: 800px) {
+  .productGrid,
+  .detailsGrid,
+  .reviewLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .productGrid { gap: 35px; }
+  .productVisual { min-height: 350px; }
+  .sideSummary { position: static; }
+}
+
+@media (max-width: 600px) {
+  .nav {
+    height: 65px;
+    padding: 0 5%;
+  }
+
+  .logo { font-size: 11px; }
+  .navLink { font-size: 10px; }
+
+  .checkout { padding: 35px 18px 25px; }
+
+  .checkoutTop h1 { letter-spacing: -2px; }
+
+  .progress {
+    gap: 6px;
+    margin-top: 25px;
+  }
+
+  .progressItem span { font-size: 8px; }
+  .stage { padding-top: 38px; }
+
+  .sampleGrid,
+  .experienceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sampleCard { min-height: 270px; }
+  .experienceCard { min-height: 260px; }
+
+  .detailsForm,
+  .reviewCard {
+    padding: 22px;
+  }
+
+  .reviewLine { gap: 10px; }
+  .reviewLine strong { max-width: 58%; }
+
+  .backButton,
+  .nextButton {
+    padding: 0 15px;
+  }
+}

@@ -1,3 +1,4 @@
+
 import './globals.css';
 import Link from 'next/link';
 import { Space_Grotesk, Inter, Kalam } from 'next/font/google';
@@ -91,6 +92,10 @@ export default function RootLayout({ children }) {
 
             <Link href="/connection-benches">
               Connection Benches
+            </Link>
+
+            <Link href="/shop/connected">
+              Shop
             </Link>
 
             <Link

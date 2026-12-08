@@ -1,0 +1,329 @@
+
+.page {
+  min-height: 100vh;
+  background: #fff8ed;
+  color: #202020;
+  padding: 70px 7% 90px;
+}
+
+.hero {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #e47b43;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  margin: 0 0 18px;
+}
+
+.intro {
+  max-width: 580px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #666;
+}
+
+.products {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 30px;
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid #eee5d9;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.program {
+  background: #edf1ff;
+  border-color: #dce3ff;
+}
+
+.productTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.available,
+.comingSoon {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  padding: 9px 12px;
+  border-radius: 30px;
+}
+
+.available {
+  color: #27734a;
+  background: #e4f5e9;
+}
+
+.comingSoon {
+  color: #6250a5;
+  background: #e3e0ff;
+}
+
+.productNumber {
+  font-size: 14px;
+  font-weight: 700;
+  color: #aaa;
+}
+
+.productContent {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.category {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #e47b43;
+  margin: 0 0 12px;
+}
+
+.productContent h2 {
+  font-size: clamp(27px, 3vw, 38px);
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  margin: 0 0 20px;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #626262;
+  margin: 0 0 20px;
+}
+
+.productContent ul {
+  padding-left: 20px;
+  margin: 0 0 30px;
+  color: #444;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin-top: auto;
+}
+
+.priceNote {
+  font-size: 12px;
+  color: #777;
+  margin: 3px 0 22px;
+  line-height: 1.5;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 52px;
+  padding: 15px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #202020;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primaryButton:hover {
+  background: #e47b43;
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  margin-top: 12px;
+  background: transparent;
+  color: #202020;
+  border: 1px solid #c8c8c8;
+}
+
+.secondaryButton:hover {
+  background: #202020;
+  color: #fff;
+}
+
+.formSection {
+  position: relative;
+  max-width: 720px;
+  margin: 65px auto 0;
+  padding: 40px;
+  background: #fff;
+  border: 1px solid #eee5d9;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  scroll-margin-top: 30px;
+}
+
+.closeButton {
+  display: block;
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #777;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.formSection h2 {
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin: 0 0 12px;
+}
+
+.formIntro {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form > label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.form input:not([type="radio"]) {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  color: #202020;
+  font: inherit;
+  font-weight: 400;
+}
+
+.form input:focus {
+  outline: 2px solid #e47b43;
+  outline-offset: 2px;
+}
+
+.form fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+}
+
+.form legend {
+  padding: 0 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.form .radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.radioLabel input {
+  accent-color: #e47b43;
+}
+
+.formNote {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0;
+}
+
+.bottom {
+  margin: 90px auto 0;
+  text-align: center;
+}
+
+.bottom h2 {
+  font-size: clamp(25px, 4vw, 38px);
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+.bottom p {
+  color: #777;
+  font-size: 15px;
+}
+
+@media (max-width: 750px) {
+  .page {
+    padding: 50px 5% 65px;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .product {
+    padding: 25px;
+  }
+
+  .productTop {
+    margin-bottom: 32px;
+  }
+
+  .formSection {
+    padding: 25px;
+    margin-top: 40px;
+  }
+
+  .formSection h2 {
+    font-size: 27px;
+  }
+}
