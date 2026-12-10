@@ -2,7 +2,7 @@
 import './globals.css';
 import Link from 'next/link';
 import { Space_Grotesk, Inter, Kalam } from 'next/font/google';
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from '@vercel/analytics/next';
 
 const display = Space_Grotesk({
   subsets: ['latin'],
@@ -94,7 +94,7 @@ export default function RootLayout({ children }) {
               Connection Benches
             </Link>
 
-            <Link href="/shop/connected">
+            <Link href="/shop">
               Shop
             </Link>
 
@@ -112,8 +112,14 @@ export default function RootLayout({ children }) {
         <footer className="site-footer">
           <p>
             &copy; {new Date().getFullYear()} Operation Reconnect
+            {' '}
+            <Link href="/privacy">Privacy Policy</Link>
+            {' '}
+            <Link href="/terms">Terms & Conditions</Link>
           </p>
         </footer>
+
+        <Analytics />
       </body>
     </html>
   );
